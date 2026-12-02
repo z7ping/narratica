@@ -2,7 +2,7 @@ import type { Context as ClientContext } from '@deepseek-ai/cordis'
 import type {} from '@deepseek-ai/dsh-client-ui-renderer/client'
 
 /**
- * DSH 0.2.1-rc.3 正式 Web 插槽桥：
+ * DSH Web 插槽桥（沿用 rc.3 keyed main 设计）：
  * Main Panel 采用 keyed 'main'，不再覆盖 'conversation'；
  * Sidebar Footer 继续使用上游提供的插槽，不复制宿主 UI。
  */

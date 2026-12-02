@@ -29,15 +29,15 @@
   "dependencies": {
     "@narratica/client-layout": "workspace:*",
     "@narratica/contracts": "workspace:*",
-    "@deepseek-ai/dsh-client-ui-renderer": "0.2.1-rc.3"
+    "@deepseek-ai/dsh-client-ui-renderer": "0.2.2-rc.5"
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "4.0.5",
-    "@deepseek-ai/dsh-client-ui-slots": "0.2.1-rc.3",
+    "@deepseek-ai/cordis": "4.1.0",
+    "@deepseek-ai/dsh-client-ui-slots": "0.2.2-rc.5",
     "@narratica/client-runtime": "0.0.0",
     "@narratica/client-workspace": "0.0.0",
     "react": "^18.2.0",
-    "@deepseek-ai/dsh-api-session-controller": "0.2.1-rc.3"
+    "@deepseek-ai/dsh-api-session-controller": "0.2.2-rc.5"
   },
   "files": [
     "lib"

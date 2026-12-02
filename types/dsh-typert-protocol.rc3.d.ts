@@ -1,5 +1,5 @@
-// DSH 0.2.1-rc.3 Host out-of-tree Typert analyzer-only declaration mirror.
-// Source: deepseek-ai/deepseek-harness tag dsh-v0.2.1-rc.3
+// DSH 0.2.2-rc.5 Host out-of-tree Typert analyzer-only declaration mirror.
+// Source: deepseek-ai/deepseek-harness tag dsh-v0.2.2-rc.5
 // packages/typert/generator/tests/fixtures/remote-model/typert-protocol.d.ts
 // Runtime and Client compilation MUST use the official npm module identity.
 declare module '@deepseek-ai/dsh-typert-protocol' {

@@ -8,7 +8,7 @@ export const packagesRoot = resolve(repoRoot, 'packages')
 export const releaseDir = resolve(repoRoot, 'dist/release')
 export const ENTRY_PACKAGE = '@narratica/narratica'
 export const REPOSITORY_URL = 'git+https://github.com/z7ping/narratica.git'
-export const DSH_VERSION = '0.1.1-rc.2'
+export { DSH_VERSION } from '../dsh-baseline.mjs'
 
 export const dependencyFields = [
   'dependencies',

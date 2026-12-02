@@ -73,6 +73,7 @@ const approvedBuilds = new Map([
   ['@google/genai', false],
   ['protobufjs', false],
   ['node-addon-require-builtin', false],
+  ['msgpackr-extract', false],
 ])
 
 function yamlKey(name) {
