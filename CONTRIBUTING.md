@@ -4,10 +4,10 @@ Narratica 当前处于 Alpha / Developer Preview 阶段。现阶段优先保证�
 
 ## 开发环境
 
-- Node.js：推荐 24，最低 `22.19.0`
+- Node.js：`24.9.0` 或更高
 - pnpm：`11.7.0`
-- DSH：`0.1.1-rc.2`
-- Cordis：`4.0.1`
+- DSH：`0.2.2-rc.5`
+- Cordis：`4.1.0`
 
 安装依赖并运行完整检查：
 

@@ -12,15 +12,15 @@
 
 <p align="center">
   <a href="https://github.com/z7ping/narratica/actions/workflows/ci.yml"><img alt="持续集成" src="https://github.com/z7ping/narratica/actions/workflows/ci.yml/badge.svg" /></a>
-  <img alt="Node.js 22.19+ 或 24+" src="https://img.shields.io/badge/Node.js-22.19%2B%20%7C%2024%2B-339933?logo=node.js&logoColor=white" />
+  <img alt="Node.js 24.9+" src="https://img.shields.io/badge/Node.js-24.9%2B-339933?logo=node.js&logoColor=white" />
   <img alt="pnpm 11.7.0" src="https://img.shields.io/badge/pnpm-11.7.0-F69220?logo=pnpm&logoColor=white" />
-  <img alt="DSH 0.2.1 rc.3" src="https://img.shields.io/badge/DSH-0.2.1--rc.3-0D1B2A" />
+  <img alt="DSH 0.2.2 rc.5" src="https://img.shields.io/badge/DSH-0.2.2--rc.5-0D1B2A" />
   <img alt="开发预览" src="https://img.shields.io/badge/status-development%20preview-FF8A1F" />
 </p>
 
 
 > [!WARNING]
-> DSH 0.2.1-rc.3 的依赖锁文件、构建及 Windows 本机 Profile/Web 冒烟已验证；故事库、小说工作台、模型设置与导演会话可加载。完整测试套件、跨平台与媒体 Provider 尚未验收。模型请求仍需要可用的账号额度或 API Key。
+> DSH 0.2.2-rc.5 正在适配，依赖锁文件、构建及 Profile/Web 冒烟尚未验证；之前的 0.2.1-rc.3 已完成 Windows 本机 Profile/Web 冒烟。完整测试套件、跨平台与媒体 Provider 尚未验收。模型请求仍需要可用的账号额度或 API Key。
 
 Narratica 面向故事创作者，让同一个故事项目从想法逐步推进到小说、剧本与分镜，再到图片、视频、音频生成、合成和交付。
 
@@ -88,17 +88,17 @@ Narratica 的默认 DSH Profile 名称是 `narratica`。它是开箱即用的安
 首次创建 Profile 时，需要同时加入锁定的 DSH Web Bundle 和 Narratica 顶层 Bundle：
 
 ```bash
-dsh plugin --profile narratica add @deepseek-ai/dsh-web-app@0.2.1-rc.3 @narratica/narratica
+dsh plugin --profile narratica add @deepseek-ai/dsh-web-app@0.2.2-rc.5 @narratica/narratica
 ```
 
 Alpha 预览版本应显式使用对应 dist-tag：
 
 ```bash
-dsh plugin --profile narratica add @deepseek-ai/dsh-web-app@0.2.1-rc.3 @narratica/narratica@alpha
+dsh plugin --profile narratica add @deepseek-ai/dsh-web-app@0.2.2-rc.5 @narratica/narratica@alpha
 ```
 
 > [!WARNING]
-> 上述路径已经按 DSH `0.2.1-rc.3` CLI 核实，但 `@narratica/narratica` 尚未完成 npm 首发。发布前执行会因 Registry 中不存在该包而失败；现阶段请使用后面的源码开发预览。
+> 上述路径须在 DSH `0.2.2-rc.5` CLI 重新验证，但 `@narratica/narratica` 尚未完成 npm 首发。发布前执行会因 Registry 中不存在该包而失败；现阶段请使用后面的源码开发预览。
 
 安装完成后的组合是：
 
@@ -131,10 +131,10 @@ dsh plugin --profile narratica remove @narratica/narratica
 
 | 工具 | 要求 |
 | --- | --- |
-| Node.js | 推荐 24；最低 `22.19.0` |
+| Node.js | `24.9.0` 或更高 |
 | pnpm | `11.7.0` |
-| DSH | `0.2.1-rc.3` |
-| Cordis | `4.0.5` |
+| DSH | `0.2.2-rc.5` |
+| Cordis | `4.1.0` |
 | 操作系统 | Windows / macOS / Linux |
 
 不要自行把 DSH 或 pnpm 改成无约束的 `latest`。

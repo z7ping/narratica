@@ -35,15 +35,15 @@
     }
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-client-ui-slots": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-client-ui-slots": "0.2.2-rc.5",
     "react": "^18.2.0",
-    "@deepseek-ai/dsh-api-session-controller": "0.2.1-rc.3"
+    "@deepseek-ai/dsh-api-session-controller": "0.2.2-rc.5"
   },
   "files": [
     "lib"
   ],
   "devDependencies": {
-    "@deepseek-ai/dsh-client-ui-renderer": "0.2.1-rc.3"
+    "@deepseek-ai/dsh-client-ui-renderer": "0.2.2-rc.5"
   },
   "dependencies": {
     "dompurify": "3.4.17",

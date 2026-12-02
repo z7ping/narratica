@@ -45,7 +45,7 @@ await mkdir(profileDir, { recursive: true })
 
 // 单包发行不再为任何内部 @narratica/* 建立本地 override。local 与 registry
 // 两种模式都必须模拟真实用户：Profile 顶层只安装一个 @narratica/narratica。
-const workspacePolicy = `allowBuilds:\n  esbuild: true\n  node-pty: true\n  koffi: true\n  '@deepseek-ai/dsh-subprocess-local@${DSH_VERSION}': true\n  '@google/genai': false\n  protobufjs: false\n  node-addon-require-builtin: false\n`
+const workspacePolicy = `allowBuilds:\n  esbuild: true\n  node-pty: true\n  koffi: true\n  '@deepseek-ai/dsh-subprocess-local@${DSH_VERSION}': true\n  '@google/genai': false\n  protobufjs: false\n  node-addon-require-builtin: false\n  msgpackr-extract: false\n`
 const workspacePolicyPath = resolve(profileDir, 'pnpm-workspace.yaml')
 await writeFile(workspacePolicyPath, workspacePolicy)
 
