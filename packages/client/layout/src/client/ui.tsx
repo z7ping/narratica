@@ -73,7 +73,7 @@ export function useAiActionConfirmation() {
       </div>
       <div className="modal-actions">
         <button className="btn" type="button" autoFocus onClick={cancel}>取消</button>
-        <button className="btn primary" type="button" onClick={() => { const execute = pending.execute; setPending(undefined); execute() }}>确认并调用 AI <AiActionHint kind={pending.kind} /></button>
+        <button className="btn primary" type="button" onClick={() => { const execute = pending.execute; setPending(undefined); execute() }}>确认并调用 AI <AiActionHint kind={pending.kind ?? 'director'} /></button>
       </div>
     </div>
   </>
