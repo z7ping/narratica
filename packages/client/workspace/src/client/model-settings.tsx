@@ -3,7 +3,6 @@ import { createPortal } from 'react-dom'
 import type { Context } from '@deepseek-ai/cordis'
 import type {} from '@deepseek-ai/dsh-client-ui-renderer/client'
 import type {} from '@deepseek-ai/dsh-client-ui-settings/client'
-import type { ModelSelectionProjection } from '@deepseek-ai/dsh-api-session-controller/types'
 import type { InjectFace, PropsRuntime } from '@deepseek-ai/dsh-client-ui-slots'
 import type { ProjectId } from '@narratica/contracts'
 import type {} from '@narratica/client-layout/client'
@@ -273,7 +272,7 @@ export function applyModelSettings(ctx: Context): void {
       const response = await ctx.remote.session.modelCatalog()
       if (!response.ok) throw new Error(response.error.message)
       const catalog = response.value
-      const projection = ctx.sessions.binding(sessionId)?.session.projections.faceOf('modelSelection').getSnapshot() as ModelSelectionProjection | undefined
+      const projection = ctx.sessions.binding(sessionId)?.session.projections.faceOf('modelSelection').getSnapshot() as { readonly next: DshModelSelection } | undefined
       const current = projection?.next ?? catalog.default
       return modelView({ result: { ok: true, value: { current, groups: catalog.groups, failures: catalog.failures, routable: catalog.routableProviders.includes(current.provider) && catalog.groups.some(group => group.id === current.provider && group.models.some(model => model.id === current.model)) } } })
     } finally {
